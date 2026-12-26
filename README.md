@@ -7,7 +7,7 @@ Can these contexts help machines better recognizing and understanding the earnin
 
 In this project, we augment [Earnings-21/22](https://github.com/revdotcom/speech-datasets/tree/main) corpus by correcting their transcription and associating each earnings call with its contexts, including presentation slides, earnings news release as well as a list of meeting participants' names and affiliations. All our data are public (e.g., downloaded from the companies website), as opposed to [other financial databases](https://faq.library.upenn.edu/business/faq/45579#:~:text=Where%20available%2C%20they%20also%20provide%20access%20to%20the%20Powerpoint%20presentations%20that%20accompany%20the%20conference%20calls%2C%20as%20well%20as%20audio%20files.) which are not available to many researchers.
 
-In particular, we also provide baselines in [icefall](https://github.com/k2-fsa/icefall/tree/master/icefall) toolkit for contextualized ASR, where we hope to improve the speech recognition of context-specific vocabulary and named entities, such as the names of companies, products, events and people, which are hard for conventional ASR to recognize correctly.
+In particular, we also provide baselines in [icefall](https://github.com/k2-fsa/icefall/tree/master/icefall) toolkit for contextualized ASR, where we hope to improve the speech recognition of context-specific vocabulary and named entities, such as the names of companies, products, events and people, which are hard for conventional ASR to recognize correctly. The baseline code is in the [`context` branch](https://github.com/huangruizhe/icefall/tree/context/egs/spgispeech/ASR/pruned_transducer_stateless7_context) of our icefall fork.
 
 ### Cite this dataset
 
